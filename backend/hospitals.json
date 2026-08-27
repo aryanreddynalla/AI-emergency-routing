@@ -9,7 +9,7 @@
     ],
     "doctor": "Dr. Ravi",
     "doctor_specialty": "cardiology",
-    "doctor_on_duty": false,
+    "doctor_on_duty": true,
     "timing": "6 PM - 10 PM",
     "contact": "9000000001",
     "last_updated_minutes": 0,
@@ -18,33 +18,33 @@
   {
     "name": "Apollo Demo Hospital",
     "location": "Hyderabad",
-    "emergency": true,
+    "emergency": false,
     "services": [
       "neurology",
       "dermatology"
     ],
     "doctor": "Dr. Meera",
     "doctor_specialty": "neurology",
-    "doctor_on_duty": true,
-    "timing": "5 PM - 9 PM",
+    "doctor_on_duty": false,
+    "timing": "6 PM - 10 PM",
     "contact": "9000000002",
-    "last_updated_minutes": 7,
+    "last_updated_minutes": 0,
     "distance_km": 5.1
   },
   {
     "name": "Government Demo Hospital",
     "location": "Hyderabad",
-    "emergency": true,
+    "emergency": false,
     "services": [
       "cardiology",
       "neurology"
     ],
     "doctor": "Dr. Arun",
     "doctor_specialty": "neurology",
-    "doctor_on_duty": true,
-    "timing": "24 Hours",
+    "doctor_on_duty": false,
+    "timing": "6 PM - 10 PM",
     "contact": "9000000003",
-    "last_updated_minutes": 10,
+    "last_updated_minutes": 0,
     "distance_km": 6.4
   },
   {
@@ -58,9 +58,9 @@
     "doctor": "Dr. Kiran",
     "doctor_specialty": "orthopedics",
     "doctor_on_duty": true,
-    "timing": "8 AM - 8 PM",
+    "timing": "6 PM - 10 PM",
     "contact": "9000000004",
-    "last_updated_minutes": 5,
+    "last_updated_minutes": 0,
     "distance_km": 4.5
   },
   {
@@ -74,9 +74,9 @@
     "doctor": "Dr. Anil",
     "doctor_specialty": "cardiology",
     "doctor_on_duty": true,
-    "timing": "10 AM - 6 PM",
+    "timing": "6 PM - 10 PM",
     "contact": "9000000005",
-    "last_updated_minutes": 5,
+    "last_updated_minutes": 0,
     "distance_km": 2.8
   }
 ]
