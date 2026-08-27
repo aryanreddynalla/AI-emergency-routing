@@ -1,0 +1,67 @@
+[
+  {
+    "name": "CityCare Hospital",
+    "location": "Hyderabad",
+    "emergency": true,
+    "services": ["cardiology", "orthopedics"],
+    "doctor": "Dr. Ravi",
+    "doctor_specialty": "cardiology",
+    "doctor_on_duty": true,
+    "timing": "6 PM - 10 PM",
+    "contact": "9000000001",
+    "last_updated_minutes": 5,
+    "distance_km": 3.2
+  },
+  {
+    "name": "Apollo Demo Hospital",
+    "location": "Hyderabad",
+    "emergency": true,
+    "services": ["neurology", "dermatology"],
+    "doctor": "Dr. Meera",
+    "doctor_specialty": "neurology",
+    "doctor_on_duty": true,
+    "timing": "5 PM - 9 PM",
+    "contact": "9000000002",
+    "last_updated_minutes": 7,
+    "distance_km": 5.1
+  },
+  {
+    "name": "Government Demo Hospital",
+    "location": "Hyderabad",
+    "emergency": true,
+    "services": ["cardiology", "neurology"],
+    "doctor": "Dr. Arun",
+    "doctor_specialty": "neurology",
+    "doctor_on_duty": true,
+    "timing": "24 Hours",
+    "contact": "9000000003",
+    "last_updated_minutes": 10,
+    "distance_km": 6.4
+  },
+  {
+    "name": "Sunrise Demo Hospital",
+    "location": "Hyderabad",
+    "emergency": true,
+    "services": ["orthopedics", "dermatology"],
+    "doctor": "Dr. Kiran",
+    "doctor_specialty": "orthopedics",
+    "doctor_on_duty": true,
+    "timing": "8 AM - 8 PM",
+    "contact": "9000000004",
+    "last_updated_minutes": 5,
+    "distance_km": 4.5
+  },
+  {
+    "name": "Metro Care Hospital",
+    "location": "Hyderabad",
+    "emergency": false,
+    "services": ["cardiology", "neurology"],
+    "doctor": "Dr. Anil",
+    "doctor_specialty": "cardiology",
+    "doctor_on_duty": true,
+    "timing": "10 AM - 6 PM",
+    "contact": "9000000005",
+    "last_updated_minutes": 5,
+    "distance_km": 2.8
+  }
+]
